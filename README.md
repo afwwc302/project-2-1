@@ -77,7 +77,7 @@ Here's a link on [how to give a good lightning talk](https://www.semrush.com/blo
 
 ### Submission
 
-**Materials must be submitted on April 5th**
+**Materials must be submitted on September 13th**
 
 Your technical report will be hosted on Github Enterprise. Make sure it includes:
 
@@ -93,7 +93,7 @@ Your technical report will be hosted on Github Enterprise. Make sure it includes
 
 ### Presentation Structure
 
-**You must be ready to present your findings by the start of class on (insert date).**
+**You must be ready to present your findings by the start of class on September 13th.**
 
 - **Must be within time limit - not more than 5 minutes.**
 - Use Google Slides or some other visual aid (Keynote, Powerpoint, etc).
