@@ -1,4 +1,4 @@
-# ![](https://ga-dash.s3.amazonaws.com/production/assets/logo-9f88ae6c9c3871690e33280fcf557f33.png) Project 1: World Development Statistics
+# ![](https://ga-dash.s3.amazonaws.com/production/assets/logo-9f88ae6c9c3871690e33280fcf557f33.png) Project 2: World Development Statistics
 
 ### Overview
 
@@ -87,13 +87,13 @@ Your technical report will be hosted on Github Enterprise. Make sure it includes
 - Presentation slides
 - Any other necessary files (images, etc.)
 
-**Please fork the project, download or clone to your local machine, and submit a link in the [Google Classroom](https://classroom.google.com/c/NzA0OTg0MzEwNjAy) assignment.**
+**Please fork the project, download or clone to your local machine, and submit a link in the [Google Classroom](https://classroom.google.com/u/1/w/NzY2MDg0NDc2ODM4/t/all) assignment.**
 
 ---
 
 ### Presentation Structure
 
-**You must be ready to present your findings by the start of class on September 13th.**
+**You must be ready to present your findings by the start of class on June 27th.**
 
 - **Must be within time limit - not more than 5 minutes.**
 - Use Google Slides or some other visual aid (Keynote, Powerpoint, etc).
