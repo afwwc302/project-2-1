@@ -22,7 +22,6 @@ Generally speaking, you will be asked to come up with a data science problem. Th
 > 2. Consider the data you will use. Based on the contents of this data, think about some questions you could reasonably answer. These questions should aim to solve some kind of problem.
 > 3. Based on these questions, what would bring some kind value to your audience? This can be business insights, increase sales, make decisions, etc.
 > 4. Put everything from the above steps together into a few sentences that describe the specific problem you are trying to solve and who it will benefit.
-> [Here is a blog post](https://towardsdatascience.com/defining-a-data-science-problem-4cbf15a2a461) about crafting a data science problem statement.
 
 Here are some example prompts if you need inspiration:
 > * Climate change will disproportionately affect countries at lower sea levels. In anctipation of sea level rise, you have been hired by a non-profit to identify which countries are most at risk and to report back the top 5 countries where relief and aid should be directed*.
